@@ -10,4 +10,4 @@ sha256 sums for packages:
     5c8135afc3342bb7111e0c0ba4436885fe534e1a870fc91aae33d9a9c9e82fd8  opencv-4.5.4-openvino-dldt-2021.4.1-vc16-avx2.7z
     ad2c4e6e34f3d2302fd525052bec070c91aaf79265ea4b0416a46326be36543c  opencv-4.5.4-openvino-dldt-2021.4.1-vc16-avx2-debug.7z
     0b88bbdced7bfb7e08cf9f34c41798d47988844ab8d3ba939c95ffcdff25a877  opencv-4.5.4-openvino-dldt-2021.4.1-vc16-avx2.zip
-    d49f6a8ef304de4f5617baf8d9ece51b53a76b3cf5ce26377e4ed7632f0ac467  opencv-4.5.4-vc14_vc15.exe
+    d49f6a8ef304de4f5617baf8d9ece51b53a76b3cf5ce26377e4ed7632f0ac467  opencv-4.5.4-vc14_vc15.exe## hey welcome to the king Era
